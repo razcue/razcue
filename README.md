@@ -32,9 +32,11 @@ Software engineer. I build and ship reliable software that saves businesses time
 
 ## 🗺️ Exploring
 
-Ways to use AI to ship reliable software faster, and to take repetitive work off businesses:
-- **Agent-assisted development** — From planning to UI components, with specs, tests and review to keep the result reliable
-- **Business automation** — Finding the repetitive tasks where AI can save time and money
+How to make AI-built software reliable enough to ship, tested daily through [agent-kit](https://razcue.github.io/agent-kit/en):
+- **Parallel agent sessions** — Several changes side by side in one working tree, each checked and committed on its own
+- **Safe database work** — Agents test migrations on a disposable PostgreSQL, never on production
+- **Predictable releases** — An ordered plan of what production has, what's missing and what must wait
+- **Agents that learn from corrections** — Repeated corrections become rules that are checked automatically
 
 ## 📝 Latest Blog Posts
 
@@ -57,13 +59,13 @@ Ways to use AI to ship reliable software faster, and to take repetitive work off
 
 <p align="center">
   <a href="https://razcue.github.io">
-    <img src="https://img.shields.io/badge/website-%23096375.svg?&style=for-the-badge&logo=google-chrome&logoColor=white" alt="website" />
+    <img src="assets/badges/website.svg" alt="website" />
   </a>
   <a href="mailto:razcue@yandex.com">
-    <img src="https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
+    <img src="assets/badges/email.svg" alt="email" />
   </a>
   <a href="https://wa.me/5354761244">
-    <img src="https://img.shields.io/badge/whatsapp-%2325D366.svg?&style=for-the-badge&logo=whatsapp&logoColor=white" alt="whatsapp" />
+    <img src="assets/badges/whatsapp.svg" alt="whatsapp" />
   </a>
 </p>
 
@@ -72,6 +74,6 @@ Ways to use AI to ship reliable software faster, and to take repetitive work off
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=razcue&label=Profile%20Views&color=6B5B95&style=for-the-badge" alt="profile views" />
   <a href="https://razcue.github.io/#open-to">
-    <img src="https://img.shields.io/badge/open%20to%20work-%2300BFFF.svg?&style=for-the-badge&logo=briefcase&logoColor=white" alt="open to work" />
+    <img src="assets/badges/open-to-work.svg" alt="open to work" />
   </a>
 </p>
