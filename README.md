@@ -1,4 +1,6 @@
-# Rayko Azcue
+# Rayko Azcue Pérez
+
+Software engineer. I build and ship reliable software that saves businesses time and money.
 
 <!-- Hero Banner - adapts to light/dark mode -->
 <p align="center">
@@ -9,6 +11,10 @@
   </picture>
 </p>
 
+## 🚀 Projects
+
+- **[agent-kit](https://razcue.github.io/agent-kit/en)** — Open source kit that sets up projects for Claude Code. [Docs](https://razcue.github.io/agent-kit/en) · [Source](https://github.com/razcue/agent-kit)
+- **[T3Super](https://t3super.razcue-dev.workers.dev/)** (alpha) — 1v1 tic-tac-toe browser game with random board rules, gear and abilities.
 
 ## 🛠 Tech Stack
 
@@ -26,14 +32,14 @@
 
 ## 🗺️ Exploring
 
-Building local AI setups to automate:
-- **UI Development** — Agent-assisted component generation
-- **Job Hunting** — Search → Validate → Apply workflow  
-- **Ideas & Planning** — Autonomous brainstorming agents
+Ways to use AI to ship reliable software faster, and to take repetitive work off businesses:
+- **Agent-assisted development** — From planning to UI components, with specs, tests and review to keep the result reliable
+- **Business automation** — Finding the repetitive tasks where AI can save time and money
 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [The AI Bubble, March to October 2026: How the Debate Changed](https://razcue.github.io/blog/ai-bubble-debate-2026/) — Record revenue, a $1T chip sell-off, a Fed rate hike and IMF warnings: how the AI bubble debate changed month by month.
 - [Why Astro Changes Everything for Web Development](https://razcue.github.io/blog/astro-changes-everything/) — Explore how Astro is revolutionizing web development with partial hydration, zero JS by default, and incredible performance metrics that actually matter.
 <!-- BLOG-POST-LIST:END -->
 
@@ -41,9 +47,9 @@ Building local AI setups to automate:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=razcue&theme=dark&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=razcue&theme=transparent&hide_border=true">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=razcue&theme=transparent&hide_border=true" alt="streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://razcue-github-io.vercel.app/api/streak?locale=en&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://razcue-github-io.vercel.app/api/streak?locale=en&theme=light">
+    <img src="https://razcue-github-io.vercel.app/api/streak?locale=en&theme=light" alt="streak" />
   </picture>
 </p>
 
