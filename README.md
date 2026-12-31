@@ -1,6 +1,6 @@
 # Rayko Azcue Pérez
 
-Software engineer. I build and ship reliable software that saves businesses time and money.
+Software engineer. I build reliable software for businesses. Creator of agent-kit and Blue CSS. EN/ES.
 
 <!-- Hero Banner - adapts to light/dark mode -->
 <p align="center">
@@ -13,7 +13,8 @@ Software engineer. I build and ship reliable software that saves businesses time
 
 ## 🚀 Projects
 
-- **[agent-kit](https://razcue.github.io/agent-kit/en)** — Open source kit that sets up projects for Claude Code. [Docs](https://razcue.github.io/agent-kit/en) · [Source](https://github.com/razcue/agent-kit)
+- **[agent-kit](https://razcue.github.io/agent-kit/)** — Open source kit that sets up projects for Claude Code. [Docs](https://razcue.github.io/agent-kit/) · [Source](https://github.com/razcue/agent-kit)
+- **[Blue CSS](https://razcue.github.io/blue-css/)** — Open source CSS framework without classes: write good HTML and ship only the styles you use. [Docs](https://razcue.github.io/blue-css/) · [Source](https://github.com/razcue/blue-css)
 - **[T3Super](https://t3super.razcue-dev.workers.dev/)** (alpha) — 1v1 tic-tac-toe browser game with random board rules, gear and abilities.
 
 ## 🛠 Tech Stack
@@ -32,7 +33,7 @@ Software engineer. I build and ship reliable software that saves businesses time
 
 ## 🗺️ Exploring
 
-How to make AI-built software reliable enough to ship, tested daily through [agent-kit](https://razcue.github.io/agent-kit/en):
+How to make AI-built software reliable enough to ship, tested daily through [agent-kit](https://razcue.github.io/agent-kit/):
 - **Parallel agent sessions** — Several changes side by side in one working tree, each checked and committed on its own
 - **Safe database work** — Agents test migrations on a disposable PostgreSQL, never on production
 - **Predictable releases** — An ordered plan of what production has, what's missing and what must wait
