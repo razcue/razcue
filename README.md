@@ -1,6 +1,6 @@
 # Rayko Azcue Pérez
 
-Software engineer. I build reliable software for businesses. Creator of agent-kit and Blue CSS. EN/ES.
+Software engineer. I build reliable software for business. Creator of agent-kit and Blue CSS. EN/ES.
 
 <!-- Hero Banner - adapts to light/dark mode -->
 <p align="center">
